@@ -1,0 +1,13 @@
+﻿recording,camera,frames,first_pts_s,last_pts_s,image
+22c47ee4,1,8;11;14;17;20;23,0.258333,0.758333,background/22c47ee4/cam1_background.png
+22c47ee4,2,8;11;14;17;20;23,0.265,0.765,background/22c47ee4/cam2_background.png
+22c47ee4,3,8;11;14;17;20;23,0.245,0.745,background/22c47ee4/cam3_background.png
+22c47ee4,4,8;11;14;17;20;23,0.266667,0.766667,background/22c47ee4/cam4_background.png
+2f4ebdd1,1,8;11;14;17;20;23,0.253333,0.753333,background/2f4ebdd1/cam1_background.png
+2f4ebdd1,2,8;11;14;17;20;23,0.25,0.75,background/2f4ebdd1/cam2_background.png
+2f4ebdd1,3,8;11;14;17;20;23,0.268333,0.768333,background/2f4ebdd1/cam3_background.png
+2f4ebdd1,4,8;11;14;17;20;23,0.266667,0.766667,background/2f4ebdd1/cam4_background.png
+6f0b352f,1,8;11;14;17;20;23,0.255,0.755,background/6f0b352f/cam1_background.png
+6f0b352f,2,8;11;14;17;20;23,0.261667,0.761667,background/6f0b352f/cam2_background.png
+6f0b352f,3,8;11;14;17;20;23,0.26,0.76,background/6f0b352f/cam3_background.png
+6f0b352f,4,8;11;14;17;20;23,0.26,0.76,background/6f0b352f/cam4_background.png

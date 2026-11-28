@@ -1,0 +1,2072 @@
+[
+  {
+    "frame_id": "22c47ee4_f136",
+    "individual_id": "22c47ee4",
+    "individual_label": "session_22c47ee4",
+    "time_s": 4.533333,
+    "time_after_hammer_s": 3.5583329999999997,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        420.5483093261719,
+        363.6029968261719
+      ],
+      [
+        418.4780578613281,
+        406.38763427734375
+      ],
+      [
+        416.9021301269531,
+        451.19970703125
+      ],
+      [
+        420.0652160644531,
+        495.2432861328125
+      ],
+      [
+        423.1884460449219,
+        537.8535766601562
+      ]
+    ],
+    "side_plus": [
+      [
+        502.6856689453125,
+        352.4806213378906
+      ],
+      [
+        502.4866943359375,
+        396.3332214355469
+      ],
+      [
+        514.2576293945312,
+        442.824951171875
+      ],
+      [
+        525.6114501953125,
+        488.6881103515625
+      ],
+      [
+        514.5487060546875,
+        543.5209350585938
+      ]
+    ],
+    "box": [
+      114,
+      168,
+      620,
+      826
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "22c47ee4_f138",
+    "individual_id": "22c47ee4",
+    "individual_label": "session_22c47ee4",
+    "time_s": 4.6,
+    "time_after_hammer_s": 3.6249999999999996,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        420.88006591796875,
+        364.37744140625
+      ],
+      [
+        418.9200439453125,
+        407.1333923339844
+      ],
+      [
+        417.4034118652344,
+        451.8983154296875
+      ],
+      [
+        420.5163269042969,
+        495.707763671875
+      ],
+      [
+        423.63018798828125,
+        538.0974731445312
+      ]
+    ],
+    "side_plus": [
+      [
+        502.5002136230469,
+        353.2210998535156
+      ],
+      [
+        502.30181884765625,
+        396.71240234375
+      ],
+      [
+        513.9464721679688,
+        442.79833984375
+      ],
+      [
+        526.046630859375,
+        488.6593017578125
+      ],
+      [
+        515.544921875,
+        543.4702758789062
+      ]
+    ],
+    "box": [
+      114,
+      168,
+      620,
+      826
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "22c47ee4_f140",
+    "individual_id": "22c47ee4",
+    "individual_label": "session_22c47ee4",
+    "time_s": 4.666667,
+    "time_after_hammer_s": 3.6916670000000003,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        421.0183410644531,
+        365.2060546875
+      ],
+      [
+        419.19305419921875,
+        407.9224548339844
+      ],
+      [
+        417.7514953613281,
+        452.6314697265625
+      ],
+      [
+        420.84405517578125,
+        496.29302978515625
+      ],
+      [
+        423.9727783203125,
+        538.6069946289062
+      ]
+    ],
+    "side_plus": [
+      [
+        502.4534606933594,
+        353.67852783203125
+      ],
+      [
+        502.4571533203125,
+        397.0221252441406
+      ],
+      [
+        514.2979736328125,
+        443.0737609863281
+      ],
+      [
+        526.8237915039062,
+        488.6991271972656
+      ],
+      [
+        516.9320678710938,
+        542.6860961914062
+      ]
+    ],
+    "box": [
+      114,
+      168,
+      620,
+      826
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "22c47ee4_f142",
+    "individual_id": "22c47ee4",
+    "individual_label": "session_22c47ee4",
+    "time_s": 4.733333,
+    "time_after_hammer_s": 3.758333,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        421.3094787597656,
+        366.0389709472656
+      ],
+      [
+        419.7214050292969,
+        408.6459655761719
+      ],
+      [
+        418.3921813964844,
+        453.1979675292969
+      ],
+      [
+        421.3578796386719,
+        496.6208801269531
+      ],
+      [
+        424.335693359375,
+        538.8461303710938
+      ]
+    ],
+    "side_plus": [
+      [
+        502.1012878417969,
+        353.8148193359375
+      ],
+      [
+        502.4962463378906,
+        397.27325439453125
+      ],
+      [
+        514.8702392578125,
+        443.5599670410156
+      ],
+      [
+        527.6283569335938,
+        489.4681091308594
+      ],
+      [
+        517.5845336914062,
+        543.419921875
+      ]
+    ],
+    "box": [
+      114,
+      168,
+      620,
+      826
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "22c47ee4_f144",
+    "individual_id": "22c47ee4",
+    "individual_label": "session_22c47ee4",
+    "time_s": 4.8,
+    "time_after_hammer_s": 3.8249999999999997,
+    "representative": true,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        421.0,
+        368.0
+      ],
+      [
+        420.0,
+        410.0
+      ],
+      [
+        419.0,
+        454.0
+      ],
+      [
+        422.0,
+        497.0
+      ],
+      [
+        425.0,
+        539.0
+      ]
+    ],
+    "side_plus": [
+      [
+        501.0,
+        355.0
+      ],
+      [
+        502.0,
+        398.0
+      ],
+      [
+        515.0,
+        444.0
+      ],
+      [
+        528.0,
+        490.0
+      ],
+      [
+        518.0,
+        544.0
+      ]
+    ],
+    "box": [
+      114,
+      168,
+      620,
+      826
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "22c47ee4_f146",
+    "individual_id": "22c47ee4",
+    "individual_label": "session_22c47ee4",
+    "time_s": 4.866667,
+    "time_after_hammer_s": 3.8916669999999995,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        421.1969909667969,
+        369.03668212890625
+      ],
+      [
+        420.3631896972656,
+        410.7861022949219
+      ],
+      [
+        419.48797607421875,
+        454.45654296875
+      ],
+      [
+        422.4879150390625,
+        497.2251281738281
+      ],
+      [
+        425.4595642089844,
+        539.14453125
+      ]
+    ],
+    "side_plus": [
+      [
+        500.95452880859375,
+        355.56561279296875
+      ],
+      [
+        502.1131591796875,
+        398.49951171875
+      ],
+      [
+        515.3773193359375,
+        444.4376220703125
+      ],
+      [
+        528.3442993164062,
+        490.45489501953125
+      ],
+      [
+        518.1547241210938,
+        544.3329467773438
+      ]
+    ],
+    "box": [
+      114,
+      168,
+      620,
+      826
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "22c47ee4_f148",
+    "individual_id": "22c47ee4",
+    "individual_label": "session_22c47ee4",
+    "time_s": 4.933333,
+    "time_after_hammer_s": 3.958333,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        420.5840759277344,
+        369.76348876953125
+      ],
+      [
+        419.8701477050781,
+        411.352294921875
+      ],
+      [
+        419.0801086425781,
+        454.7647705078125
+      ],
+      [
+        422.0865478515625,
+        497.3418273925781
+      ],
+      [
+        425.09320068359375,
+        539.270263671875
+      ]
+    ],
+    "side_plus": [
+      [
+        500.2984924316406,
+        355.67633056640625
+      ],
+      [
+        501.6636047363281,
+        398.6317138671875
+      ],
+      [
+        515.2623901367188,
+        444.49481201171875
+      ],
+      [
+        528.2059326171875,
+        490.5613098144531
+      ],
+      [
+        517.7716674804688,
+        544.4503173828125
+      ]
+    ],
+    "box": [
+      114,
+      168,
+      620,
+      826
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "22c47ee4_f150",
+    "individual_id": "22c47ee4",
+    "individual_label": "session_22c47ee4",
+    "time_s": 5.0,
+    "time_after_hammer_s": 4.025,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        422.4772644042969,
+        371.3604431152344
+      ],
+      [
+        421.3804626464844,
+        412.4154052734375
+      ],
+      [
+        420.22027587890625,
+        455.3627624511719
+      ],
+      [
+        422.8594665527344,
+        497.6488952636719
+      ],
+      [
+        425.5652770996094,
+        539.39013671875
+      ]
+    ],
+    "side_plus": [
+      [
+        502.11236572265625,
+        357.3942565917969
+      ],
+      [
+        503.0038757324219,
+        400.105712890625
+      ],
+      [
+        516.3060913085938,
+        445.8793640136719
+      ],
+      [
+        528.8956909179688,
+        491.7402038574219
+      ],
+      [
+        518.1676635742188,
+        544.6947631835938
+      ]
+    ],
+    "box": [
+      114,
+      168,
+      620,
+      826
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "22c47ee4_f152",
+    "individual_id": "22c47ee4",
+    "individual_label": "session_22c47ee4",
+    "time_s": 5.066667,
+    "time_after_hammer_s": 4.091667,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        422.6018981933594,
+        371.64862060546875
+      ],
+      [
+        421.7608947753906,
+        412.6867370605469
+      ],
+      [
+        420.718994140625,
+        455.4970703125
+      ],
+      [
+        423.2420654296875,
+        497.66949462890625
+      ],
+      [
+        425.8758544921875,
+        539.445556640625
+      ]
+    ],
+    "side_plus": [
+      [
+        502.11651611328125,
+        357.0994567871094
+      ],
+      [
+        503.1877136230469,
+        399.9714050292969
+      ],
+      [
+        516.7919921875,
+        446.07373046875
+      ],
+      [
+        529.6510620117188,
+        492.0762023925781
+      ],
+      [
+        519.1714477539062,
+        544.4163208007812
+      ]
+    ],
+    "box": [
+      114,
+      168,
+      620,
+      826
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "22c47ee4_f154",
+    "individual_id": "22c47ee4",
+    "individual_label": "session_22c47ee4",
+    "time_s": 5.133333,
+    "time_after_hammer_s": 4.158333000000001,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        423.9300231933594,
+        373.0808410644531
+      ],
+      [
+        422.81292724609375,
+        413.4462890625
+      ],
+      [
+        421.5257568359375,
+        455.72540283203125
+      ],
+      [
+        423.8625793457031,
+        497.4322814941406
+      ],
+      [
+        426.3935241699219,
+        538.5752563476562
+      ]
+    ],
+    "side_plus": [
+      [
+        501.6740417480469,
+        358.3719177246094
+      ],
+      [
+        502.1697692871094,
+        400.6124267578125
+      ],
+      [
+        515.0161743164062,
+        446.51324462890625
+      ],
+      [
+        528.7486572265625,
+        492.4662780761719
+      ],
+      [
+        518.6621704101562,
+        543.775390625
+      ]
+    ],
+    "box": [
+      114,
+      168,
+      620,
+      826
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "2f4ebdd1_f151",
+    "individual_id": "2f4ebdd1",
+    "individual_label": "session_2f4ebdd1",
+    "time_s": 5.033333,
+    "time_after_hammer_s": 3.778333,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        564.284423828125,
+        402.28253173828125
+      ],
+      [
+        544.2660522460938,
+        456.01983642578125
+      ],
+      [
+        521.2950439453125,
+        507.7940673828125
+      ],
+      [
+        502.384033203125,
+        561.5986938476562
+      ],
+      [
+        491.45806884765625,
+        614.4887084960938
+      ]
+    ],
+    "side_plus": [
+      [
+        642.123779296875,
+        437.5260009765625
+      ],
+      [
+        614.0616455078125,
+        479.2457275390625
+      ],
+      [
+        598.8721923828125,
+        534.8787231445312
+      ],
+      [
+        582.98388671875,
+        585.583740234375
+      ],
+      [
+        566.2807006835938,
+        641.4444580078125
+      ]
+    ],
+    "box": [
+      380,
+      226,
+      785,
+      1020
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "2f4ebdd1_f156",
+    "individual_id": "2f4ebdd1",
+    "individual_label": "session_2f4ebdd1",
+    "time_s": 5.2,
+    "time_after_hammer_s": 3.9450000000000003,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        563.7271728515625,
+        402.58599853515625
+      ],
+      [
+        543.7139282226562,
+        456.4283142089844
+      ],
+      [
+        520.7313232421875,
+        508.28912353515625
+      ],
+      [
+        501.7938232421875,
+        562.1548461914062
+      ],
+      [
+        490.8630065917969,
+        615.0750122070312
+      ]
+    ],
+    "side_plus": [
+      [
+        641.6525268554688,
+        437.7571716308594
+      ],
+      [
+        613.6398315429688,
+        479.5840759277344
+      ],
+      [
+        598.5314331054688,
+        535.3404541015625
+      ],
+      [
+        582.58447265625,
+        586.1444091796875
+      ],
+      [
+        565.7941284179688,
+        642.046142578125
+      ]
+    ],
+    "box": [
+      380,
+      226,
+      785,
+      1020
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "2f4ebdd1_f161",
+    "individual_id": "2f4ebdd1",
+    "individual_label": "session_2f4ebdd1",
+    "time_s": 5.366667,
+    "time_after_hammer_s": 4.111667,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        563.2198486328125,
+        402.825439453125
+      ],
+      [
+        543.2101440429688,
+        456.7336120605469
+      ],
+      [
+        520.251708984375,
+        508.6561279296875
+      ],
+      [
+        501.3351135253906,
+        562.5612182617188
+      ],
+      [
+        490.4316711425781,
+        615.5100708007812
+      ]
+    ],
+    "side_plus": [
+      [
+        641.2700805664062,
+        437.9205322265625
+      ],
+      [
+        613.2581787109375,
+        479.81781005859375
+      ],
+      [
+        598.18310546875,
+        535.662353515625
+      ],
+      [
+        582.23876953125,
+        586.5535888671875
+      ],
+      [
+        565.4135131835938,
+        642.502197265625
+      ]
+    ],
+    "box": [
+      380,
+      226,
+      785,
+      1020
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "2f4ebdd1_f166",
+    "individual_id": "2f4ebdd1",
+    "individual_label": "session_2f4ebdd1",
+    "time_s": 5.533333,
+    "time_after_hammer_s": 4.278333,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        563.0912475585938,
+        402.85040283203125
+      ],
+      [
+        543.1002197265625,
+        456.8332824707031
+      ],
+      [
+        520.1143188476562,
+        508.8220520019531
+      ],
+      [
+        501.134033203125,
+        562.7655639648438
+      ],
+      [
+        490.161376953125,
+        615.7366333007812
+      ]
+    ],
+    "side_plus": [
+      [
+        641.1515502929688,
+        437.9190368652344
+      ],
+      [
+        613.1388549804688,
+        479.8902282714844
+      ],
+      [
+        598.0895385742188,
+        535.839111328125
+      ],
+      [
+        582.108642578125,
+        586.7855834960938
+      ],
+      [
+        565.1913452148438,
+        642.7586669921875
+      ]
+    ],
+    "box": [
+      380,
+      226,
+      785,
+      1020
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "2f4ebdd1_f171",
+    "individual_id": "2f4ebdd1",
+    "individual_label": "session_2f4ebdd1",
+    "time_s": 5.7,
+    "time_after_hammer_s": 4.445,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        563.0513305664062,
+        402.8838806152344
+      ],
+      [
+        543.064697265625,
+        456.882568359375
+      ],
+      [
+        520.0812377929688,
+        508.8754577636719
+      ],
+      [
+        501.0613708496094,
+        562.8153076171875
+      ],
+      [
+        490.0545349121094,
+        615.7901611328125
+      ]
+    ],
+    "side_plus": [
+      [
+        641.0772094726562,
+        437.943115234375
+      ],
+      [
+        613.0606079101562,
+        479.92474365234375
+      ],
+      [
+        598.0259399414062,
+        535.8941650390625
+      ],
+      [
+        582.0304565429688,
+        586.8519287109375
+      ],
+      [
+        565.0634765625,
+        642.837158203125
+      ]
+    ],
+    "box": [
+      380,
+      226,
+      785,
+      1020
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "2f4ebdd1_f176",
+    "individual_id": "2f4ebdd1",
+    "individual_label": "session_2f4ebdd1",
+    "time_s": 5.866667,
+    "time_after_hammer_s": 4.611667,
+    "representative": true,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        563.0,
+        403.0
+      ],
+      [
+        543.0,
+        457.0
+      ],
+      [
+        520.0,
+        509.0
+      ],
+      [
+        501.0,
+        563.0
+      ],
+      [
+        490.0,
+        616.0
+      ]
+    ],
+    "side_plus": [
+      [
+        641.0,
+        438.0
+      ],
+      [
+        613.0,
+        480.0
+      ],
+      [
+        598.0,
+        536.0
+      ],
+      [
+        582.0,
+        587.0
+      ],
+      [
+        565.0,
+        643.0
+      ]
+    ],
+    "box": [
+      380,
+      226,
+      785,
+      1020
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "2f4ebdd1_f181",
+    "individual_id": "2f4ebdd1",
+    "individual_label": "session_2f4ebdd1",
+    "time_s": 6.033333,
+    "time_after_hammer_s": 4.778333,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        563.041015625,
+        403.03546142578125
+      ],
+      [
+        543.0204467773438,
+        457.041015625
+      ],
+      [
+        520.0036010742188,
+        509.064453125
+      ],
+      [
+        500.9835205078125,
+        563.066162109375
+      ],
+      [
+        489.96337890625,
+        616.0427856445312
+      ]
+    ],
+    "side_plus": [
+      [
+        641.0465698242188,
+        438.06707763671875
+      ],
+      [
+        613.0394897460938,
+        480.04803466796875
+      ],
+      [
+        598.0386962890625,
+        536.0516357421875
+      ],
+      [
+        582.0104370117188,
+        587.0758666992188
+      ],
+      [
+        564.9702758789062,
+        643.094482421875
+      ]
+    ],
+    "box": [
+      380,
+      226,
+      785,
+      1020
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "2f4ebdd1_f186",
+    "individual_id": "2f4ebdd1",
+    "individual_label": "session_2f4ebdd1",
+    "time_s": 6.2,
+    "time_after_hammer_s": 4.945,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        563.099853515625,
+        403.0135498046875
+      ],
+      [
+        543.0582275390625,
+        457.0224914550781
+      ],
+      [
+        520.019775390625,
+        509.0469970703125
+      ],
+      [
+        500.9930725097656,
+        563.0624389648438
+      ],
+      [
+        489.97052001953125,
+        616.051513671875
+      ]
+    ],
+    "side_plus": [
+      [
+        641.1604614257812,
+        438.0499267578125
+      ],
+      [
+        613.1299438476562,
+        480.04278564453125
+      ],
+      [
+        598.1014404296875,
+        536.0655517578125
+      ],
+      [
+        582.0576782226562,
+        587.1047973632812
+      ],
+      [
+        564.9934692382812,
+        643.1350708007812
+      ]
+    ],
+    "box": [
+      380,
+      226,
+      785,
+      1020
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "2f4ebdd1_f191",
+    "individual_id": "2f4ebdd1",
+    "individual_label": "session_2f4ebdd1",
+    "time_s": 6.366667,
+    "time_after_hammer_s": 5.111667,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        563.1246948242188,
+        403.14306640625
+      ],
+      [
+        543.0794677734375,
+        457.11859130859375
+      ],
+      [
+        520.0504760742188,
+        509.10968017578125
+      ],
+      [
+        501.0290222167969,
+        563.1185302734375
+      ],
+      [
+        490.0030517578125,
+        616.0809326171875
+      ]
+    ],
+    "side_plus": [
+      [
+        641.161376953125,
+        438.1227111816406
+      ],
+      [
+        613.14453125,
+        480.1277160644531
+      ],
+      [
+        598.133056640625,
+        536.1636352539062
+      ],
+      [
+        582.0966796875,
+        587.18701171875
+      ],
+      [
+        565.0325317382812,
+        643.1701049804688
+      ]
+    ],
+    "box": [
+      380,
+      226,
+      785,
+      1020
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "2f4ebdd1_f196",
+    "individual_id": "2f4ebdd1",
+    "individual_label": "session_2f4ebdd1",
+    "time_s": 6.533333,
+    "time_after_hammer_s": 5.278333,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        563.1056518554688,
+        403.159912109375
+      ],
+      [
+        543.0520629882812,
+        457.1510009765625
+      ],
+      [
+        520.0194091796875,
+        509.1629333496094
+      ],
+      [
+        501.0166015625,
+        563.1904296875
+      ],
+      [
+        489.99505615234375,
+        616.135986328125
+      ]
+    ],
+    "side_plus": [
+      [
+        641.1724243164062,
+        438.1503601074219
+      ],
+      [
+        613.149169921875,
+        480.17120361328125
+      ],
+      [
+        598.12353515625,
+        536.2108764648438
+      ],
+      [
+        582.0858154296875,
+        587.2484741210938
+      ],
+      [
+        565.0252685546875,
+        643.2216186523438
+      ]
+    ],
+    "box": [
+      380,
+      226,
+      785,
+      1020
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "6f0b352f_f180",
+    "individual_id": "6f0b352f",
+    "individual_label": "session_6f0b352f",
+    "time_s": 5.993333,
+    "time_after_hammer_s": 5.0083329999999995,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        454.69940185546875,
+        499.2678527832031
+      ],
+      [
+        459.1364440917969,
+        549.8740234375
+      ],
+      [
+        460.0738220214844,
+        597.886962890625
+      ],
+      [
+        462.5837097167969,
+        644.794189453125
+      ],
+      [
+        462.33843994140625,
+        685.3444213867188
+      ]
+    ],
+    "side_plus": [
+      [
+        524.0907592773438,
+        495.51251220703125
+      ],
+      [
+        528.7960205078125,
+        544.8109741210938
+      ],
+      [
+        536.0337524414062,
+        592.0971069335938
+      ],
+      [
+        539.0900268554688,
+        638.6329956054688
+      ],
+      [
+        539.7616577148438,
+        684.6760864257812
+      ]
+    ],
+    "box": [
+      294,
+      235,
+      704,
+      1279
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "6f0b352f_f184",
+    "individual_id": "6f0b352f",
+    "individual_label": "session_6f0b352f",
+    "time_s": 6.126667,
+    "time_after_hammer_s": 5.141667,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        454.7171630859375,
+        489.0278625488281
+      ],
+      [
+        459.52685546875,
+        538.9432373046875
+      ],
+      [
+        460.693603515625,
+        585.9688720703125
+      ],
+      [
+        463.05615234375,
+        631.2108154296875
+      ],
+      [
+        462.4323425292969,
+        670.8010864257812
+      ]
+    ],
+    "side_plus": [
+      [
+        523.4383544921875,
+        485.25030517578125
+      ],
+      [
+        528.0272827148438,
+        533.8494262695312
+      ],
+      [
+        534.8928833007812,
+        580.325927734375
+      ],
+      [
+        537.2048950195312,
+        625.2744750976562
+      ],
+      [
+        537.9850463867188,
+        669.8961181640625
+      ]
+    ],
+    "box": [
+      294,
+      235,
+      704,
+      1279
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "6f0b352f_f188",
+    "individual_id": "6f0b352f",
+    "individual_label": "session_6f0b352f",
+    "time_s": 6.26,
+    "time_after_hammer_s": 5.2749999999999995,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        454.6472473144531,
+        484.9263916015625
+      ],
+      [
+        459.2734680175781,
+        534.6652221679688
+      ],
+      [
+        460.09954833984375,
+        581.6175537109375
+      ],
+      [
+        462.25299072265625,
+        627.7879638671875
+      ],
+      [
+        461.7108459472656,
+        668.2824096679688
+      ]
+    ],
+    "side_plus": [
+      [
+        523.5775756835938,
+        481.0877380371094
+      ],
+      [
+        528.008056640625,
+        529.6277465820312
+      ],
+      [
+        534.5034790039062,
+        576.127685546875
+      ],
+      [
+        536.5621948242188,
+        622.3713989257812
+      ],
+      [
+        537.531005859375,
+        668.045654296875
+      ]
+    ],
+    "box": [
+      294,
+      235,
+      704,
+      1279
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "6f0b352f_f192",
+    "individual_id": "6f0b352f",
+    "individual_label": "session_6f0b352f",
+    "time_s": 6.393333,
+    "time_after_hammer_s": 5.408333,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        454.6112365722656,
+        483.2301330566406
+      ],
+      [
+        458.70172119140625,
+        533.1597290039062
+      ],
+      [
+        458.9841003417969,
+        580.2334594726562
+      ],
+      [
+        460.50537109375,
+        626.65771484375
+      ],
+      [
+        459.4565124511719,
+        667.3011474609375
+      ]
+    ],
+    "side_plus": [
+      [
+        523.7677612304688,
+        480.2635192871094
+      ],
+      [
+        527.73974609375,
+        529.0064086914062
+      ],
+      [
+        533.8474731445312,
+        575.8727416992188
+      ],
+      [
+        535.3463745117188,
+        622.6644287109375
+      ],
+      [
+        535.63623046875,
+        668.5143432617188
+      ]
+    ],
+    "box": [
+      294,
+      235,
+      704,
+      1279
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "6f0b352f_f196",
+    "individual_id": "6f0b352f",
+    "individual_label": "session_6f0b352f",
+    "time_s": 6.526667,
+    "time_after_hammer_s": 5.5416669999999995,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        454.2580871582031,
+        481.7750244140625
+      ],
+      [
+        457.7279052734375,
+        531.9010620117188
+      ],
+      [
+        457.38360595703125,
+        579.0880737304688
+      ],
+      [
+        458.112060546875,
+        625.8267822265625
+      ],
+      [
+        456.3728942871094,
+        666.7022094726562
+      ]
+    ],
+    "side_plus": [
+      [
+        524.03466796875,
+        479.8957824707031
+      ],
+      [
+        527.3865356445312,
+        528.9037475585938
+      ],
+      [
+        532.98291015625,
+        576.0279541015625
+      ],
+      [
+        533.765380859375,
+        623.101806640625
+      ],
+      [
+        533.1917724609375,
+        669.1182861328125
+      ]
+    ],
+    "box": [
+      294,
+      235,
+      704,
+      1279
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "6f0b352f_f200",
+    "individual_id": "6f0b352f",
+    "individual_label": "session_6f0b352f",
+    "time_s": 6.66,
+    "time_after_hammer_s": 5.675,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        454.2748107910156,
+        481.2447814941406
+      ],
+      [
+        457.2410583496094,
+        531.1604614257812
+      ],
+      [
+        456.2985534667969,
+        578.0859375
+      ],
+      [
+        456.5284423828125,
+        624.9661865234375
+      ],
+      [
+        454.4269714355469,
+        665.9309692382812
+      ]
+    ],
+    "side_plus": [
+      [
+        524.010009765625,
+        479.8948669433594
+      ],
+      [
+        526.890869140625,
+        528.7318115234375
+      ],
+      [
+        531.8689575195312,
+        575.548583984375
+      ],
+      [
+        532.1903076171875,
+        622.718017578125
+      ],
+      [
+        531.2393188476562,
+        668.915771484375
+      ]
+    ],
+    "box": [
+      294,
+      235,
+      704,
+      1279
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "6f0b352f_f204",
+    "individual_id": "6f0b352f",
+    "individual_label": "session_6f0b352f",
+    "time_s": 6.793333,
+    "time_after_hammer_s": 5.808332999999999,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        454.04278564453125,
+        480.5291442871094
+      ],
+      [
+        456.4965515136719,
+        530.47021484375
+      ],
+      [
+        454.9743957519531,
+        577.4043579101562
+      ],
+      [
+        454.4992980957031,
+        624.3427124023438
+      ],
+      [
+        451.8959655761719,
+        665.35986328125
+      ]
+    ],
+    "side_plus": [
+      [
+        523.970947265625,
+        479.91717529296875
+      ],
+      [
+        526.3905639648438,
+        528.8248901367188
+      ],
+      [
+        530.8565673828125,
+        575.7247314453125
+      ],
+      [
+        530.4713134765625,
+        622.8480224609375
+      ],
+      [
+        528.9578247070312,
+        669.0586547851562
+      ]
+    ],
+    "box": [
+      294,
+      235,
+      704,
+      1279
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "6f0b352f_f208",
+    "individual_id": "6f0b352f",
+    "individual_label": "session_6f0b352f",
+    "time_s": 6.926667,
+    "time_after_hammer_s": 5.941667,
+    "representative": true,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        454.0,
+        480.0
+      ],
+      [
+        456.0,
+        530.0
+      ],
+      [
+        454.0,
+        577.0
+      ],
+      [
+        453.0,
+        624.0
+      ],
+      [
+        450.0,
+        665.0
+      ]
+    ],
+    "side_plus": [
+      [
+        524.0,
+        480.0
+      ],
+      [
+        526.0,
+        529.0
+      ],
+      [
+        530.0,
+        576.0
+      ],
+      [
+        529.0,
+        623.0
+      ],
+      [
+        527.0,
+        669.0
+      ]
+    ],
+    "box": [
+      294,
+      235,
+      704,
+      1279
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "6f0b352f_f212",
+    "individual_id": "6f0b352f",
+    "individual_label": "session_6f0b352f",
+    "time_s": 7.06,
+    "time_after_hammer_s": 6.074999999999999,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        453.9906311035156,
+        479.7863464355469
+      ],
+      [
+        455.69232177734375,
+        529.7982788085938
+      ],
+      [
+        453.3746337890625,
+        576.8265991210938
+      ],
+      [
+        452.07623291015625,
+        623.8642578125
+      ],
+      [
+        448.8770751953125,
+        664.8062744140625
+      ]
+    ],
+    "side_plus": [
+      [
+        524.013916015625,
+        480.178466796875
+      ],
+      [
+        525.752197265625,
+        529.2033081054688
+      ],
+      [
+        529.4423828125,
+        576.2197265625
+      ],
+      [
+        528.0550537109375,
+        623.0968627929688
+      ],
+      [
+        525.7896728515625,
+        668.8552856445312
+      ]
+    ],
+    "box": [
+      294,
+      235,
+      704,
+      1279
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  },
+  {
+    "frame_id": "6f0b352f_f216",
+    "individual_id": "6f0b352f",
+    "individual_label": "session_6f0b352f",
+    "time_s": 7.193333,
+    "time_after_hammer_s": 6.208333,
+    "representative": false,
+    "station_parameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "side_minus": [
+      [
+        454.1409606933594,
+        479.4192810058594
+      ],
+      [
+        455.6119384765625,
+        529.4984741210938
+      ],
+      [
+        453.1095886230469,
+        576.5797729492188
+      ],
+      [
+        451.73455810546875,
+        623.6751708984375
+      ],
+      [
+        448.4836730957031,
+        664.6469116210938
+      ]
+    ],
+    "side_plus": [
+      [
+        524.2725830078125,
+        479.9764099121094
+      ],
+      [
+        525.806884765625,
+        529.0811767578125
+      ],
+      [
+        529.3106689453125,
+        576.1549682617188
+      ],
+      [
+        527.8057861328125,
+        623.0178833007812
+      ],
+      [
+        525.500244140625,
+        668.7286987304688
+      ]
+    ],
+    "box": [
+      294,
+      235,
+      704,
+      1279
+    ],
+    "visibility_exclusion_polygons": [],
+    "landmark_review_status": "LANDMARK_GUIDE_VISUAL_QA",
+    "use_for_island_statistics": false,
+    "notes": "Session ID only; island and individual linkage unspecified"
+  }
+]

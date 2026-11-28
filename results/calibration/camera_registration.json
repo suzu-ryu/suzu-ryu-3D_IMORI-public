@@ -1,0 +1,443 @@
+[
+  {
+    "individual_id": "22c47ee4",
+    "camera": 1,
+    "calibration_camera": 1,
+    "matches": 3,
+    "status": "WITHHELD_FEW_MATCHES"
+  },
+  {
+    "individual_id": "22c47ee4",
+    "camera": 2,
+    "calibration_camera": 2,
+    "matches": 1558,
+    "matches_within_2px": 1526,
+    "fit_inliers": 1219,
+    "withheld_matches": 312,
+    "withheld_median_px": 0.2536890965858134,
+    "withheld_q90_px": 0.5739587430284572,
+    "median_inlier_px": 0.25154889301082417,
+    "inlier_span_px": [
+      718.36,
+      610.5
+    ],
+    "scale": 0.9988314026098322,
+    "matrix": [
+      [
+        0.9988313162471734,
+        0.00041535943924050526,
+        0.041356500065050344
+      ],
+      [
+        -0.00041535943924050526,
+        0.9988313162471734,
+        0.47292494044338945
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "status": "CONDITIONAL"
+  },
+  {
+    "individual_id": "22c47ee4",
+    "camera": 3,
+    "calibration_camera": 3,
+    "matches": 15,
+    "matches_within_2px": 3,
+    "fit_inliers": 3,
+    "withheld_matches": 3,
+    "withheld_median_px": 277.11449098074166,
+    "withheld_q90_px": 586.9014823171066,
+    "median_inlier_px": 0.8062581007809853,
+    "inlier_span_px": [
+      450.22,
+      111.4
+    ],
+    "scale": 0.9801358617618267,
+    "matrix": [
+      [
+        0.9801263420134172,
+        0.0043198614557111185,
+        3.663617655859699
+      ],
+      [
+        -0.0043198614557111185,
+        0.9801263420134172,
+        17.263990038175475
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "status": "WITHHELD_REGISTRATION_QUALITY"
+  },
+  {
+    "individual_id": "22c47ee4",
+    "camera": 4,
+    "calibration_camera": 4,
+    "matches": 5,
+    "matches_within_2px": 5,
+    "inlier_span_px": [
+      201.0,
+      1164.0
+    ],
+    "withheld_median_px": 2.2818447744093193,
+    "withheld_q90_px": 3.0942181706825296,
+    "max_holdout_px": 3.2339877476150196,
+    "pairs": [
+      [
+        450.0,
+        74.0,
+        450.0,
+        86.0,
+        0.67,
+        0.137
+      ],
+      [
+        432.0,
+        714.0,
+        433.0,
+        713.0,
+        0.624,
+        0.174
+      ],
+      [
+        633.0,
+        680.0,
+        629.0,
+        682.0,
+        0.706,
+        0.063
+      ],
+      [
+        512.0,
+        1225.0,
+        509.0,
+        1217.0,
+        0.618,
+        0.263
+      ],
+      [
+        485.0,
+        1238.0,
+        486.0,
+        1230.0,
+        0.79,
+        0.134
+      ]
+    ],
+    "basis": "calibration_via_2f4ebdd1_with_top_middle_bottom_holdout",
+    "status": "REFERENCE_PROJECTED",
+    "matrix": [
+      [
+        0.9722761635249818,
+        0.003387162553992264,
+        8.214511433362828
+      ],
+      [
+        -0.003387162553992264,
+        0.9722761635249818,
+        26.095322968586345
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "individual_id": "2f4ebdd1",
+    "camera": 1,
+    "calibration_camera": 1,
+    "matches": 6,
+    "status": "WITHHELD_FEW_MATCHES"
+  },
+  {
+    "individual_id": "2f4ebdd1",
+    "camera": 2,
+    "calibration_camera": 2,
+    "matches": 1548,
+    "matches_within_2px": 1514,
+    "fit_inliers": 1209,
+    "withheld_matches": 310,
+    "withheld_median_px": 0.2471420212485134,
+    "withheld_q90_px": 0.5588681762092583,
+    "median_inlier_px": 0.23334635856396962,
+    "inlier_span_px": [
+      910.94,
+      609.8
+    ],
+    "scale": 0.9992162445241078,
+    "matrix": [
+      [
+        0.9992160232027233,
+        0.0006650532283772131,
+        -0.582727787402068
+      ],
+      [
+        -0.0006650532283772131,
+        0.9992160232027233,
+        0.4413118647070514
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "status": "CONDITIONAL"
+  },
+  {
+    "individual_id": "2f4ebdd1",
+    "camera": 3,
+    "calibration_camera": 3,
+    "matches": 17,
+    "matches_within_2px": 6,
+    "fit_inliers": 4,
+    "withheld_matches": 4,
+    "withheld_median_px": 4.358209211660986,
+    "withheld_q90_px": 570.5291578595782,
+    "median_inlier_px": 1.380518699200549,
+    "inlier_span_px": [
+      423.42,
+      152.42
+    ],
+    "scale": 0.991085135024749,
+    "matrix": [
+      [
+        0.9910320495252629,
+        0.010257761977247688,
+        -10.399148257935652
+      ],
+      [
+        -0.010257761977247688,
+        0.9910320495252629,
+        7.074065148483955
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "status": "WITHHELD_REGISTRATION_QUALITY"
+  },
+  {
+    "individual_id": "2f4ebdd1",
+    "camera": 4,
+    "calibration_camera": 4,
+    "matches": 8,
+    "matches_within_2px": 8,
+    "inlier_span_px": [
+      284.0,
+      1188.0
+    ],
+    "withheld_median_px": 0.8571236836730636,
+    "withheld_q90_px": 1.479786510272106,
+    "max_holdout_px": 1.4949844649274877,
+    "pairs": [
+      [
+        454.0,
+        62.0,
+        450.0,
+        74.0,
+        0.649,
+        0.08
+      ],
+      [
+        433.0,
+        75.0,
+        429.0,
+        85.0,
+        0.894,
+        0.477
+      ],
+      [
+        480.0,
+        76.0,
+        475.0,
+        87.0,
+        0.692,
+        0.23
+      ],
+      [
+        642.0,
+        1197.0,
+        641.0,
+        1196.0,
+        0.82,
+        0.349
+      ],
+      [
+        519.0,
+        1250.0,
+        518.0,
+        1248.0,
+        0.969,
+        0.046
+      ],
+      [
+        485.0,
+        1239.0,
+        485.0,
+        1238.0,
+        0.938,
+        0.226
+      ],
+      [
+        392.0,
+        1182.0,
+        392.0,
+        1181.0,
+        0.82,
+        0.382
+      ],
+      [
+        358.0,
+        1208.0,
+        359.0,
+        1207.0,
+        0.7,
+        0.238
+      ]
+    ],
+    "basis": "fixed_die_and_lower_fixture_template_leave_one_out",
+    "status": "REFERENCE_PROJECTED",
+    "matrix": [
+      [
+        0.9894900683966799,
+        0.0037423555466293834,
+        0.2516498238188755
+      ],
+      [
+        -0.0037423555466293834,
+        0.9894900683966799,
+        13.397430471906008
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "individual_id": "6f0b352f",
+    "camera": 1,
+    "calibration_camera": 1,
+    "matches": 3,
+    "status": "WITHHELD_FEW_MATCHES"
+  },
+  {
+    "individual_id": "6f0b352f",
+    "camera": 2,
+    "calibration_camera": 2,
+    "matches": 1583,
+    "matches_within_2px": 1549,
+    "fit_inliers": 1239,
+    "withheld_matches": 317,
+    "withheld_median_px": 0.13907323108648012,
+    "withheld_q90_px": 0.3677961794420791,
+    "median_inlier_px": 0.14059416862656618,
+    "inlier_span_px": [
+      876.85,
+      607.76
+    ],
+    "scale": 0.9997915677721138,
+    "matrix": [
+      [
+        0.9997915042897719,
+        0.0003562838979591953,
+        -0.9646490849387734
+      ],
+      [
+        -0.0003562838979591953,
+        0.9997915042897719,
+        -0.31297592972019683
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "status": "CONDITIONAL"
+  },
+  {
+    "individual_id": "6f0b352f",
+    "camera": 3,
+    "calibration_camera": 3,
+    "matches": 18,
+    "matches_within_2px": 5,
+    "fit_inliers": 4,
+    "withheld_matches": 4,
+    "withheld_median_px": 353.6274105150408,
+    "withheld_q90_px": 408.18786428046474,
+    "median_inlier_px": 0.3289187664399882,
+    "inlier_span_px": [
+      227.6,
+      638.32
+    ],
+    "scale": 0.008873616943682827,
+    "matrix": [
+      [
+        0.008389252730921117,
+        0.002891628655264634,
+        597.6636960421268
+      ],
+      [
+        -0.002891628655264634,
+        0.008389252730921117,
+        1046.5375945888513
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "status": "WITHHELD_REGISTRATION_QUALITY"
+  },
+  {
+    "individual_id": "6f0b352f",
+    "camera": 4,
+    "calibration_camera": 4,
+    "matches": 688,
+    "matches_within_2px": 618,
+    "fit_inliers": 483,
+    "withheld_matches": 138,
+    "withheld_median_px": 0.6553985893056383,
+    "withheld_q90_px": 2.9272247253070076,
+    "median_inlier_px": 0.626861706133155,
+    "inlier_span_px": [
+      929.93,
+      1257.37
+    ],
+    "scale": 1.002750975302597,
+    "matrix": [
+      [
+        0.9922122303896697,
+        0.0037263155631344982,
+        -0.8555911217875007
+      ],
+      [
+        -0.0037263155631344982,
+        0.9922122303896697,
+        11.59982561127964
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "status": "REFERENCE_PROJECTED",
+    "basis": "calibration_via_2f4ebdd1_and_sift_holdout"
+  }
+]

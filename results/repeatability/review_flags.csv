@@ -1,0 +1,14 @@
+﻿individual_id,individual_label,metric,n_valid,median,minimum,maximum,range,sd,screen_range_limit,screen_status
+22c47ee4,session_22c47ee4,mean_spot_px,0,,,,,,50,INSUFFICIENT
+22c47ee4,session_22c47ee4,mean_spot_area_pct_roi,0,,,,,,0.5,INSUFFICIENT
+22c47ee4,session_22c47ee4,nearest_spot_uv,0,,,,,,0.1,INSUFFICIENT
+22c47ee4,session_22c47ee4,mean_circularity,0,,,,,,0.15,INSUFFICIENT
+22c47ee4,session_22c47ee4,mean_elongation,0,,,,,,0.5,INSUFFICIENT
+2f4ebdd1,session_2f4ebdd1,nearest_spot_uv,0,,,,,,0.1,INSUFFICIENT
+6f0b352f,session_6f0b352f,mean_spot_px,0,,,,,,50,INSUFFICIENT
+6f0b352f,session_6f0b352f,mean_spot_area_pct_roi,0,,,,,,0.5,INSUFFICIENT
+6f0b352f,session_6f0b352f,lr_diff_pp,10,6.569074401967804,-1.7276064980133725,10.111621799080766,11.839228297094138,4.109708414798815,10,HIGH_VARIATION
+6f0b352f,session_6f0b352f,nearest_spot_uv,0,,,,,,0.1,INSUFFICIENT
+6f0b352f,session_6f0b352f,mean_circularity,0,,,,,,0.15,INSUFFICIENT
+6f0b352f,session_6f0b352f,mean_elongation,0,,,,,,0.5,INSUFFICIENT
+6f0b352f,session_6f0b352f,black_u75_100_pct,10,74.95786874730913,70.45945112550108,80.67280228498889,10.213351159487814,2.9270867918228065,10,HIGH_VARIATION
